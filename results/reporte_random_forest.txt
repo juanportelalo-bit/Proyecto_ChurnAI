@@ -1,0 +1,14 @@
+Modelo: Random Forest
+
+              precision    recall  f1-score   support
+
+           0       0.86      0.82      0.84      1035
+           1       0.55      0.63      0.59       374
+
+    accuracy                           0.77      1409
+   macro avg       0.71      0.72      0.71      1409
+weighted avg       0.78      0.77      0.77      1409
+
+Matriz de confusión:
+[[846 189]
+ [139 235]]

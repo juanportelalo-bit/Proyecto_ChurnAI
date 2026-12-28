@@ -1,0 +1,3 @@
+Dataset requerido: WA_Fn-UseC_-Telco-Customer-Churn.csv
+Descárguelo de una fuente autorizada (IBM/Kaggle) y colóquelo en esta carpeta.
+No se incluye el dataset en el ZIP por derechos/licencia y tamaño.

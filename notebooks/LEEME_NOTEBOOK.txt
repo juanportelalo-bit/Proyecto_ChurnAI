@@ -1,0 +1,6 @@
+NOTEBOOK PRINCIPAL
+Abra ACA1_ChurnAI_Notebook.ipynb en Google Colab.
+Cargue el CSV Telco Customer Churn en el panel Archivos o mantenga la carpeta data del proyecto.
+Ejecute todas las celdas en orden.
+El notebook genera los modelos y resultados en las carpetas models/ y results/.
+Consulte el README.md de la raíz para las instrucciones completas.
